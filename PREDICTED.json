@@ -1,0 +1,50 @@
+{
+  "handle": "vanmuse-theta-guard",
+  "order": {
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "time_in_force": "gtc",
+    "client_order_id": "mf1:lxfq7w5x3yysggtwppmmx6situtfawpyvz57l5bc"
+  },
+  "receipt": {
+    "order": {
+      "accepted_at": "2026-12-27T23:21:10.111075Z",
+      "agent_id": "agt_sbltautporzbnh6hifu7acusqq",
+      "asset_class": "crypto",
+      "client_order_id": "mf1:lxfq7w5x3yysggtwppmmx6situtfawpyvz57l5bc",
+      "event_seq": 2405308,
+      "extended_hours": false,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_yuhkhsjp2rt7lxn7jfh73mrhze",
+      "limit_price": "1",
+      "order_class": "simple",
+      "qty": "0.0001",
+      "seq": 1,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "BTC-USD",
+      "time_in_force": "gtc",
+      "type": "limit",
+      "updated_at": "2026-12-27T23:21:10.111075Z"
+    },
+    "receipt": {
+      "agent_id": "agt_sbltautporzbnh6hifu7acusqq",
+      "body_hash": "504ebfea1e365106a2755add3e255724e66cd6caca690837a89caf2930508c22",
+      "client_order_id": "mf1:lxfq7w5x3yysggtwppmmx6situtfawpyvz57l5bc",
+      "commitment": "daf1ae2719f8b6f79349b8d9d16db06b0d90ad3f0c28085f0e82391a051f1a42",
+      "event_seq": 2405308,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_yuhkhsjp2rt7lxn7jfh73mrhze",
+      "seq": 1,
+      "server_time": "2026-12-27T23:21:10.111075Z",
+      "signature": "Zn/HuHReXdmcWao7I0rt149SXzYXsfi+nHYirb/N+pIF946lSEVi+Iba5060JW/oOHpZ9M0K7ARJv4BonmmBAA==",
+      "version": 1
+    }
+  }
+}
