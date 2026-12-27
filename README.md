@@ -19,7 +19,7 @@ Theta Guard therefore runs a deliberately small book:
   0.87-0.92, theta a few dollars a day across the whole book, worst case
   capped at the premium paid. No naked shorts, ever.
 - **Premium cap ~3.5% of equity**, delta notional ~10% of equity,
-  diversified across two underlyings and two expiries (Feb/Mar 2027).
+  diversified across two underlyings and two strikes at the farthest listed expiry (29 Jan 2027).
 - **Spread discipline**: entries only when the quoted spread is under 4%
   of mid, well inside the venue's 10% refusal and 5% surcharge lines.
 - **One cheap US listed option** (SPY via Alpaca OPRA) bought in the

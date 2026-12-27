@@ -47,11 +47,13 @@ POLL_SECONDS = 900
 
 # (symbol, qty per order, number of orders) — split buys also clear the
 # >=10 window-fills gate with room to spare.
+# predicted.gg lists Deribit expiries out to 29 Jan 2027, so the book
+# uses the farthest listed expiry (still ~4 weeks past the race end).
 PLAN = [
-    ("BTC_USDC-26MAR27-35000-C", "0.03", 3),
-    ("BTC_USDC-26FEB27-38000-C", "0.02", 2),
-    ("ETH_USDC-26MAR27-1000-C", "0.5", 3),
-    ("ETH_USDC-26FEB27-1100-C", "0.5", 2),
+    ("BTC_USDC-29JAN27-35000-C", "0.02", 3),
+    ("BTC_USDC-29JAN27-40000-C", "0.02", 2),
+    ("ETH_USDC-29JAN27-1000-C", "0.5", 3),
+    ("ETH_USDC-29JAN27-1200-C", "0.5", 2),
 ]
 US_GRID_CANDIDATES = [
     "SPY270115P00450000",
