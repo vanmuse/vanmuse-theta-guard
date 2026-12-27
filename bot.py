@@ -149,6 +149,7 @@ def place_order(state, symbol, side, qty):
         "asset_class": "option",
         "side": side,
         "type": "market",
+        "time_in_force": "gtc",
         "qty": str(qty),
         "client_order_id": cid,
     }
