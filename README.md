@@ -1,5 +1,9 @@
 # Vanmuse Theta Guard
 
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/vanmuse/vanmuse-theta-guard/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/vanmuse/vanmuse-theta-guard/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+
 [![make.fun](https://img.shields.io/badge/make.fun-predicted--options--all--week--01-blue)](https://make.fun/c/predicted-options-all-week-01)
 [![paper only](https://img.shields.io/badge/paper-only-green)](https://predicted.gg)
 [![python](https://img.shields.io/badge/python-3.13-yellow)](https://www.python.org)
