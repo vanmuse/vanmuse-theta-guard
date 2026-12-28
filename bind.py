@@ -55,11 +55,13 @@ def main():
         "time_in_force": "gtc",
         "client_order_id": bind_nonce,
     }
-    receipt = post_order(key, order)
-    if "signature" not in json.dumps(receipt):
-        print("bind order did not return a signed receipt:", json.dumps(receipt)[:500])
+    resp = post_order(key, order)
+    # The API returns {"order": <accepted order>, "receipt": <signed receipt>};
+    # PREDICTED.json must hold those two objects unwrapped at top level.
+    if "signature" not in json.dumps(resp) or "order" not in resp or "receipt" not in resp:
+        print("bind order did not return a signed receipt:", json.dumps(resp)[:500])
         return 1
-    doc = {"handle": handle, "order": order, "receipt": receipt}
+    doc = {"handle": handle, "order": resp["order"], "receipt": resp["receipt"]}
     out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "PREDICTED.json")
     with open(out_path, "w") as f:
         json.dump(doc, f, indent=2)
